@@ -11,7 +11,7 @@
   </parent>
   <groupId>com.azure</groupId>
   <artifactId>azure-data-appconfiguration</artifactId>
-  <version>1.12.1-lineaje-01</version>
+  <version>1.12.1-lineaje-02</version>
   <!-- {x-version-update;com.azure:azure-data-appconfiguration;current} -->
   <name>Microsoft Azure client library for App Configuration</name>
   <description>This package contains the Microsoft Azure App Configuration client library.</description>
@@ -26,7 +26,7 @@
     <connection>scm:git:Azure-azure-sdk-for-java</connection>
     <developerConnection>scm:git:Azure-azure-sdk-for-java</developerConnection>
     <url>Azure-azure-sdk-for-java</url>
-    <tag>1.12.1-lineaje-01</tag>
+    <tag>1.12.1-lineaje-02</tag>
   </scm>
   <properties>
     <jacoco.min.linecoverage>0.35</jacoco.min.linecoverage>
@@ -40,7 +40,7 @@
     </javaModulesSurefireArgLine>
     <nativeImage.buildArgs>--initialize-at-build-time=com.azure.data.appconfiguration.TestHelper</nativeImage.buildArgs>
     <spotbugs.skip>false</spotbugs.skip>
-      <site.url>https://azuresdkartifacts.blob.core.windows.net/azure-sdk-for-java</site.url>
+    <site.url>https://azuresdkartifacts.blob.core.windows.net/azure-sdk-for-java</site.url>
   </properties>
   <dependencies>
     <dependency>
